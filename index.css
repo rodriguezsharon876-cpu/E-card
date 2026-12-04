@@ -1,4 +1,4 @@
-/* ===== General ===== */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -13,17 +13,17 @@ body {
   padding: 20px;
 }
 
-/* ===== Tarjeta principal (diseño CELULAR) ===== */
+
 .tarjeta {
   width: 100%;
   max-width: 360px;
   background: #f1d4ee;
   border: 1px solid #333;
   border-radius: 25px;
-  padding: 15px;
+  padding: 50px;
 }
 
-/* ===== Encabezado ===== */
+
 .encabezado {
   position: relative;
   height: 245px;
@@ -99,7 +99,7 @@ body {
   color: #222;
 }
 
-/* ===== Iconos de contacto ===== */
+
 .contacto {
   position: absolute;
   top: 180px;
@@ -121,7 +121,7 @@ body {
   display: block;
 }
 
-/* ===== Título de proyectos ===== */
+
 h2 {
   margin: 10px 0 12px;
   font-family: Georgia, "Times New Roman", serif;
@@ -130,7 +130,7 @@ h2 {
   color: #6e3a73;
 }
 
-/* ===== Proyectos (2 columnas en celular) ===== */
+
 .proyectos {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -160,7 +160,7 @@ h2 {
   object-position: top;
 }
 
-/* ===== Botones ===== */
+
 .botones {
   display: flex;
   gap: 6px;
@@ -186,9 +186,7 @@ h2 {
   color: #ffffff;
 }
 
-/* =====================================================
-   TABLET (desde 700px): tarjeta más ancha, 3 columnas
-   ===================================================== */
+
 @media (min-width: 700px) {
 
   .tarjeta {
@@ -196,7 +194,7 @@ h2 {
     padding: 30px;
   }
 
-  /* El encabezado deja de usar posiciones fijas y pasa a una cuadrícula */
+
   .encabezado {
     height: auto;
     display: grid;
@@ -249,10 +247,10 @@ h2 {
   .btn { font-size: 13px; padding: 9px 4px; }
 }
 
-/* =====================================================
-   ESCRITORIO (desde 1100px): tarjeta aún más ancha
-   ===================================================== */
+
 @media (min-width: 1100px) {
   .tarjeta { max-width: 1100px; }
   .vista img { height: 160px; }
 }
+
+
